@@ -4,7 +4,7 @@ What's new in each published version of [Never Lose Tabs](README.md), newest fir
 
 ## 0.1.3
 
-With Chrome and Edge for review since December 26, 2026.
+On Chrome since December 26, 2026, and with Edge for review.
 
 - After you remove the extension, your browser opens a short form that asks why. Both questions are optional.
 
