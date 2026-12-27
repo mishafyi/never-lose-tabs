@@ -77,6 +77,9 @@ read your history or what is on a page.
 No. Your tabs become bookmarks in your own browser. There's no account and no server of ours. Details are in the
 [privacy policy](https://never-lose-tabs.myclaudeapp.com/privacy/).
 
+Only if you remove the extension, your browser opens a short form that asks why, and you decide whether to answer. In Chrome and Edge the
+form's address says which version and which browser you had.
+
 ### What does it cost?
 
 Nothing.
