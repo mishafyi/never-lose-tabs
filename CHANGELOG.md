@@ -4,7 +4,7 @@ What's new in each published version of [Never Lose Tabs](README.md), newest fir
 
 ## 0.2.0
 
-On Firefox and Edge since December 29, 2026, and with Chrome for review.
+On Firefox and Edge since December 29, 2026, on Chrome since December 30.
 
 - Anonymous usage counts help fix errors. They never hold an address, a title or a name, and Settings turns them off. Firefox asks you first.
 
