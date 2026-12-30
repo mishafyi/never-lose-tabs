@@ -4,18 +4,20 @@ Save all open tabs as bookmarks in one click, close them, and open them again wh
 in a crash, open again too.
 
 It's a browser extension, free for
-[Chrome](https://chromewebstore.google.com/detail/oljpbgnmkafhnmkbfgfocnaiigdpnlcb) and
-[Edge](https://microsoftedge.microsoft.com/addons/detail/oplnackneamedgekkjohodgcpncbmnbh); Firefox follows once Mozilla has approved
-it. This repository holds its manual and [changelog](CHANGELOG.md), not its source code.
+[Chrome](https://chromewebstore.google.com/detail/oljpbgnmkafhnmkbfgfocnaiigdpnlcb),
+[Edge](https://microsoftedge.microsoft.com/addons/detail/oplnackneamedgekkjohodgcpncbmnbh) and
+[Firefox](https://addons.mozilla.org/firefox/addon/never-lose-tabs/). This repository holds its manual and
+[changelog](CHANGELOG.md), not its source code.
 
 ![After a click on the icon: eight tabs are in the bookmarks and close in a moment](images/save.jpg)
 
 ## Save all open tabs and close them
 
-1. Add the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/oljpbgnmkafhnmkbfgfocnaiigdpnlcb) or
-   [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/oplnackneamedgekkjohodgcpncbmnbh).
+1. Add the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/oljpbgnmkafhnmkbfgfocnaiigdpnlcb),
+   [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/oplnackneamedgekkjohodgcpncbmnbh) or
+   [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/never-lose-tabs/).
 2. Click its icon. The first time, your browser asks for two things: "Read and change your bookmarks" means writing your tabs there,
-   "Read your browsing history" means seeing which tabs are open.
+   "Read your browsing history" (in Firefox "Access browser tabs") means seeing which tabs are open.
 3. Every tab of the window becomes a bookmark, in a folder named after the moment. The extension checks that all of them are there,
    gives the browser four seconds to write them down, and only then closes the tabs.
 
