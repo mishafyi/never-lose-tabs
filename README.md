@@ -76,8 +76,9 @@ read your history or what is on a page.
 
 ### Is anything sent to you?
 
-No. Your tabs become bookmarks in your own browser. There's no account and no server of ours. Details are in the
-[privacy policy](https://never-lose-tabs.myclaudeapp.com/privacy/).
+Not your tabs: they become bookmarks in your own browser. There's no account and no server of ours. Anonymous usage counts, such as which
+buttons are used, go to Google Analytics and help fix errors. Settings turns them off, and Firefox sends them only after you say yes.
+Details are in the [privacy policy](https://never-lose-tabs.myclaudeapp.com/privacy/).
 
 Only if you remove the extension, your browser opens a short form that asks why, and you decide whether to answer. In Chrome and Edge the
 form's address says which version and which browser you had.
