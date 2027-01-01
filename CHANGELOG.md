@@ -2,6 +2,12 @@
 
 What's new in each published version of [Never Lose Tabs](README.md), newest first.
 
+## 0.3.0
+
+On Chrome and Firefox since January 1, 2027.
+
+- After you put tabs away or bring them back, a small note may ask you for a rating: twice at most, a month apart.
+
 ## 0.2.0
 
 On Firefox and Edge since December 29, 2026, on Chrome since December 30.
