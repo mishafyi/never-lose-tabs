@@ -2,9 +2,15 @@
 
 What's new in each published version of [Never Lose Tabs](README.md), newest first.
 
+## 0.3.1
+
+On Chrome and Firefox since January 1, 2027, and with Edge for review.
+
+- The question for a rating is a card in the middle of the page now. It comes after the second time you put tabs away or bring them back, from the next day on, and at most twice, a month apart.
+
 ## 0.3.0
 
-On Chrome and Firefox since January 1, 2027.
+On Chrome, Firefox and Edge since January 1, 2027.
 
 - After you put tabs away or bring them back, a small note may ask you for a rating: twice at most, a month apart.
 
